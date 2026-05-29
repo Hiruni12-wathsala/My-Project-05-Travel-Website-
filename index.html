@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Explorer</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Travel Explorer</div>
+        <ul class="nav-links">
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Discover Sri Lanka</h1>
+            <p>Explore the most beautiful destinations across Sri Lanka!</p>
+            <a href="#destinations" class="btn">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section id="destinations" class="destinations">
+        <h2>Popular Destinations in Sri Lanka</h2>
+        <div class="grid">
+            <div class="place">
+                <img src="images/sigiriya.jpg" alt="Sigiriya">
+                <h3>Sigiriya</h3>
+                <p>Ancient rock fortress. UNESCO World Heritage Site with breathtaking views.</p>
+            </div>
+            <div class="place">
+                <img src="images/kandy.jpg" alt="Kandy">
+                <h3>Kandy</h3>
+                <p>Cultural capital of Sri Lanka. Famous for the Temple of the Tooth.</p>
+            </div>
+            <div class="place">
+                <img src="images/nuwaraeliya.jpg" alt="Nuwara Eliya">
+                <h3>Nuwara Eliya</h3>
+                <p>Scenic hill country town. Known as "Little England" for its colonial charm.</p>
+            </div>
+            <div class="place">
+                <img src="images/ella.jpg" alt="Ella">
+                <h3>Ella</h3>
+                <p>Beautiful mountains and waterfalls. Perfect for hiking and relaxation.</p>
+            </div>
+            <div class="place">
+                <img src="images/galle.jpg" alt="Galle">
+                <h3>Galle</h3>
+                <p>Historic fort city with colonial architecture. Famous for beaches and cafes.</p>
+            </div>
+            <div class="place">
+                <img src="images/mirissa.jpg" alt="Mirissa">
+                <h3>Mirissa</h3>
+                <p>Beautiful tropical beaches. Popular for whale watching and surfing.</p>
+            </div>
+            <div class="place">
+                <img src="images/trincomalee.jpg" alt="Trincomalee">
+                <h3>Trincomalee</h3>
+                <p>Harbor city with pristine beaches. Known for Koneswaram Temple and diving.</p>
+            </div>
+            <div class="place">
+                <img src="images/anuradhapura.jpg" alt="Anuradhapura">
+                <h3>Anuradhapura</h3>
+                <p>Ancient city full of historical ruins. Famous for sacred stupas and temples.</p>
+            </div>
+            <div class="place">
+                <img src="images/dambulla.jpg" alt="Dambulla">
+                <h3>Dambulla</h3>
+                <p>Cave temple complex. Stunning Buddha statues inside rock caves.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="booking">
+        <h2>Book Your Trip</h2>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="date" required>
+            <select required>
+                <option disabled selected>Select Destination</option>
+                <option>Sigiriya</option>
+                <option>Kandy</option>
+                <option>Nuwara Eliya</option>
+                <option>Ella</option>
+                <option>Galle</option>
+                <option>Mirissa</option>
+                <option>Trincomalee</option>
+                <option>Anuradhapura</option>
+                <option>Dambulla</option>
+            </select>
+            <textarea placeholder="Special Requests"></textarea>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/0724311229?text=Hello%2C%20I%20want%20to%20book%20a%20trip!" target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 Travel Explorer | travel@HiRu.com</p>
+    </footer>
+
+</body>
+</html>
